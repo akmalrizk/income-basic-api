@@ -1,0 +1,15 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Income {
+  id Int @id @default(autoincrement())
+  detail String
+  amount Int
+  status Boolean @default(true)
+}
